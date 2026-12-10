@@ -25,10 +25,10 @@
 @foreach (var item in Model) {
         <tr>
             <td>
-                @Html.DisplayFor(modelItem => item.Student.Course)
+                @Html.DisplayFor(modelItem => item.Student!.Name)
             </td>
             <td>
-                @Html.DisplayFor(modelItem => item.Course.Title)
+                @Html.DisplayFor(modelItem => item.Course!.Title)
             </td>
             <td>
                 <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
