@@ -1,7 +1,12 @@
+using Microsoft.EntityFrameworkCore;
+using StudentMvcLab.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddDbContext<ApplicationDbContext>(options =>
+    options.UseSqlite("Data Source=StudentMvcLab.db"));
 
 var app = builder.Build();
 
